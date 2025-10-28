@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://github.com/hadisaab2/generate_random.git",
+  "homepage": "https://hadisaab2.github.io/generate_random",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
